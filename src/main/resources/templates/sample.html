@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th = "http://www.thymeleaf.org">
+	<head>
+		<meta charset="UTF-8">
+		<title>sample submit</title>
+	</head>
+	<body>
+		<form action="/req">
+			<p>your firstname</p><input type-"text" name = "firstname"><br>
+			<p>your lastname</p><input type-"text" name = "lastname">
+			<button type="submit">submit</button>
+		</form>
+
+		<h1 th:text="${res}"></h1>
+	</body>
+</html>
+
