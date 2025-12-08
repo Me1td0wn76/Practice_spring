@@ -9,4 +9,4 @@ For more information, refer to the official Spring Boot documentation at https:/
 Spring Bootプロジェクトの基本的な構造とセットアップを示しています。  
 アプリケーションを実行するには、JavaとMavenがインストールされていることを確認してください。  
 `mvn spring-boot:run`コマンドを使用してアプリケーションを起動します。  
-詳細については、公式のSpring Bootドキュメント（https://spring.io/projects/spring-boot）を参照してください。  
+詳細については、公式のSpring Bootドキュメント（https://spring.io/projects/spring-boot） を参照してください。  
